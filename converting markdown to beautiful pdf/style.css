@@ -1,0 +1,55 @@
+/* style.css */
+body {
+    background: #0F172A;
+    color: #F8FAFC;
+    font-family: "Inter", sans-serif;
+    line-height: 1.6;
+    margin: 40px;
+}
+
+h1,
+h2,
+h3 {
+    color: #3B82F6;
+    border-bottom: 2px solid #8B5CF6;
+    padding-bottom: 5px;
+}
+
+pre,
+code {
+    background: #111827;
+    color: #F8FAFC;
+    font-family: "Fira Code", monospace;
+    padding: 12px;
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+code .k {
+    color: #60A5FA;
+}
+
+/* keywords */
+code .s {
+    color: #34D399;
+}
+
+/* strings */
+code .nf {
+    color: #FBBF24;
+}
+
+/* functions */
+code .c {
+    color: #94A3B8;
+}
+
+/* comments */
+
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 90%;
+    border: 2px solid #3B82F6;
+    border-radius: 8px;
+}

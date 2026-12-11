@@ -45,7 +45,7 @@ def separate_pdfs():
     # Walk through all subfolders
     for root, dirs, files in os.walk(source_folder):
         for file_name in files:
-            if file_name.lower().endswith(".pdf"):
+            if file_name.lower().endswith(".csv"):
                 source_path = os.path.join(root, file_name)
                 destination_path = os.path.join(destination_folder, file_name)
 
